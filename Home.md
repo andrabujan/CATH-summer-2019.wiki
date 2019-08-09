@@ -8,7 +8,7 @@ This page is dedicated to the best approach to naming various superfamilies. Her
 
 ## How to Name Superfamilies and How to Write a Good Description - A Step By Step Guide
 
-### Step 1 - Getting Started: Choose a Superfamily 
+### 1. Getting Started - Choose a Superfamily 
 The first step is to find a superfamily that you want to name. You might ask yourself 'Why can't I just choose a superfamily at random?' but as you will see, it might be quite tricky to find a suitable name for them at first, so the following steps will hopefully give you an idea on how to select a superfamily that might be easier to name. Please note that this work-flow is what I generally do during the superfamily naming process, so you might find other resources that you would rather use, or you might prefer to do the steps in a different order, or might not apply some of the steps I described at all; it's no problem, as long as you stick to the naming guidelines, everything will be alright!
 
 > 1. start at the Superfamily list, and select the 'Superfamilies with no original name' tab
@@ -32,7 +32,7 @@ The first step is to find a superfamily that you want to name. You might ask you
 * tip: I would suggest to always open the superfamily page in a new tab so you don't lose track of the superfamilies that you've already named; I usually keep a list of the superfamilies that I have named so I will know exactly which one comes next (if you want to see how my list looks, you can check the section)
 * great, now the real Sfam work begins!
 
-### Step 2 - Familiarise Yourself with the Superfamily Contents
+### 2. Familiarise Yourself with the Superfamily
 
 > 4. check the 'Curation comments' and the 'Edit' sections
 * after you've chosen the superfamily that you want to name, have a look at the 'Curation comments' section (bottom of the page) and then at the 'Edit' box (top of the page, just above the superfamily ID)
@@ -76,7 +76,7 @@ The first step is to find a superfamily that you want to name. You might ask you
 * FunFams refer to functional families
 * the information here might be useful when naming the superfamily, as it will help you to create a unique and specific name
 
-### Step 3 - Coming Up with a Suggestive, Significant and Unique Name
+### 3. Coming Up with a Suggestive, Significant and Unique Name
 
 > 10. check Pfam and InterPro for suggested names and descriptions
 * these are the most essential tools for coming up with a good name for the superfamily;
@@ -112,6 +112,7 @@ The first step is to find a superfamily that you want to name. You might ask you
 * include Pfam and InterPro ID
 
 - - - -
+
 # InterPro Guidelines
 
 * Must be no more than 100 characters
