@@ -3,13 +3,18 @@
 # Welcome to the CATH-summer-2019 wiki!
 
 
-This page is dedicated to the best approach to naming various superfamilies. Here, you will find some general naming guidelines, as well as issues to pay attention to when naming or re-naming a superfamily. Happy SFam naming!
+This page is dedicated to the best approach to naming various superfamilies. Here, you will find a step-by-step guide on how to name CATH homologous superfamilies and how to write comprehensive descriptions, including some general naming guidelines, as well as issues to pay attention to when naming or re-naming a superfamily. Happy SFam naming!
 
 
 ## How to Name Superfamilies and How to Write a Good Description - A Step By Step Guide
 
 ### 1. Getting Started - Choose a Superfamily 
-The first step is to find a superfamily that you want to name. You might ask yourself 'Why can't I just choose a superfamily at random?' but as you will see, it might be quite tricky to find a suitable name for them at first, so the following steps will hopefully give you an idea on how to select a superfamily that might be easier to name. Please note that this work-flow is what I generally do during the superfamily naming process, so you might find other resources that you would rather use, or you might prefer to do the steps in a different order, or might not apply some of the steps I described at all; it's no problem, as long as you stick to the naming guidelines, everything will be alright!
+
+If you're new to CATH, welcome!  If not, welcome back! If you need a refresher on what a superfamily is or how the CATH hierarchy works, feel free to browse through these nice resources on the CATH website (http://www.cathdb.info/wiki/doku/?id=tutorials:index, [1]) 
+
+So, what is a superfamily? Long story short, a homologous superfamily in CATH groups together protein domains which are thought to share a common ancestor and can therefore be described as homologous. This 'definition' will be useful to keep in mind in particular when you are choosing a name for the superfamily, as it needs to be as general as possible in order to include most of (preferably all) the protein domains within the superfamily, but at the same time, it also needs to be unique, concise and relatively short and easy to read/understand. Coming up with a name might seem a daunting task at first but after you go through a few examples and practice a bit yourself, it will slowly start to become an easier process in time.
+
+The first step is to find a superfamily that you want to name. You might ask yourself 'Why can't I just choose a superfamily at random?' but as you will see, it might be quite tricky to find a suitable name for some of them, so the following steps will hopefully give you an idea on how to select a superfamily that might be easier to name. Please note that this workflow is what I generally do during the superfamily naming process, so you might find other resources that you would prefer to use, or you might want to take some of the steps in a different order, or might not check some of the resources I've described at all; don't worry, as long as you stick to the naming guidelines, everything will be alright!
 
 > 1. start at the Superfamily list, and select the 'Superfamilies with no original name' tab
 * this option will filter out the superfamilies that currently have no name in CATH (so they appear as numbers only, for example 2.40.40.70)
@@ -51,6 +56,10 @@ The first step is to find a superfamily that you want to name. You might ask you
 * if the most abundant keywords are 'uncharacterised protein', please see the relevant section which describes in more detail the naming process of this type of superfamilies
 
 > 6. check the 'SwissProt' entries
+* what is UniProtKB/Swiss-Prot?
+     * is a manually annotated protein sequence database, which brings together experimental results, computed features and scientific conclusions
+     * here you can find annotated entries for many species, but the main focus is model organisms of distinct taxonomic groups to ensure the presence of representative members of all protein families
+     * together with UniProtKB/TrEMBL, its computer-annotated supplement maintained at the European Bioinformatics Institute (EBI), UniProtKB/Swiss-Prot constitutes the UniProt knowledgebase (UniProtKB) [source: https://www.ebi.ac.uk/training/online/glossary/uniprotkbswiss-prot]
 * in this tab, you can find the top 100 UniProt/SwissProt entries associated with this superfamily
      * in other words, these are the proteins/domains that the superfamily consists of
      * if you click on the ID, it will take you to the UniProt page of that protein
@@ -66,9 +75,9 @@ The first step is to find a superfamily that you want to name. You might ask you
 * these tabs are just for you to get an idea of what functions the proteins might have overall
 * you don't need to mention this in the description, unless you feel like it's of utmost importance
 * keep some functions in mind, they might be useful when you're reading the literature and later on when you start writing the description
-* GO = Gene Ontology - this refers to ...
+* GO = Gene Ontology - this term is used to describe the biology of a gene product in any organism [source: https://www.ebi.ac.uk/training/online/glossary; you can read more about GO at http://geneontology.org/]
      * you can search through the 3 tabs here - Molecular Function, Biological Processes and Cellular Component and find out more about the functions of the protein members of the superfamily
-* EC = enzyme commission entries
+* EC number = Enzyme Commission - this is a classification nomenclature for enzyme reactions [source: https://www.ebi.ac.uk/training/online/glossary; https://enzyme.expasy.org/ can also be a useful resource]
      * here you can find the EC codes and the enzymatic activities associated with the superfamily you chose
      * just to point out, most of the times it's just a reaction written or the description of what the enzyme does (e.g. hydrolyses something, reduces something else etc); again, you don't have to write that, it's more just for your information
 
@@ -214,3 +223,9 @@ As promised, here is an example of how the table/list of the superfamilies that 
  3.90.1730.10 | medium-hard | 4 = I am reasonably confident in this annotation, but I would like to have it checked | TBD (= to be discussed; Yes - I need to come back to it but I need some help, it's a tricky case)           | Name 4 | added comment/TBD | or point out that the superfamily name already exists
  3.30.2270.10 | hard | 5 = I think this is a good annotation | Discussed | Name 5 | added both name and description | or that you updated the existent name or description
  4.10.20.10 | very hard | - | - | Name 6 | edited existing name and updated description | or anything else that you find relevant
+
+
+
+References/Sources that I've used throughout:
+* [1] obviously, http://www.cathdb.info/wiki and http://www.cathdb.info/wiki/doku/?id=faq
+* [2] https://www.ebi.ac.uk/training/online/glossary/ - this is such a fantastic website, there are many resources you can find here, my favourites are the online trainings/short courses; the online glossary was a blessing, especially when I felt so lost with all the 'terrifying' terminology (there is a very nice online training on their website called 'Bioinformatics for the Terrified' - it's a great first step to get yourself acquainted with  the world of bioinformatics)
