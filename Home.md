@@ -10,9 +10,9 @@ This page is dedicated to the best approach to naming various superfamilies. Her
 
 ### 1. Getting Started - Choose a Superfamily 
 
-If you're new to CATH, welcome!  If not, welcome back! If you need a refresher on what a superfamily is or how the CATH hierarchy works, feel free to browse through these nice resources on the CATH website (http://www.cathdb.info/wiki/doku/?id=tutorials:index, [1]) 
+If you're new to CATH, welcome!  If not, welcome back! If you need a refresher on what a superfamily is or how the CATH hierarchy works, feel free to browse through these nice resources on the CATH website (http://www.cathdb.info/wiki/doku/?id=tutorials:index). At the end of this article, you can find some of the websites and other resources I have found extremely useful and referenced throughout this help-file. 
 
-So, what is a superfamily? Long story short, a homologous superfamily in CATH groups together protein domains which are thought to share a common ancestor and can therefore be described as homologous. This 'definition' will be useful to keep in mind in particular when you are choosing a name for the superfamily, as it needs to be as general as possible in order to include most of (preferably all) the protein domains within the superfamily, but at the same time, it also needs to be unique, concise and relatively short and easy to read/understand. Coming up with a name might seem a daunting task at first but after you go through a few examples and practice a bit yourself, it will slowly start to become an easier process in time.
+So, what is a superfamily? Long story short, a homologous superfamily in CATH groups together protein domains which are thought to share a common ancestor and can therefore be described as homologous [1]. This 'definition' will be useful to keep in mind in particular when you are choosing a name for the superfamily, as it needs to be as general as possible in order to include most of (preferably all) the protein domains within the superfamily, but at the same time, it also needs to be unique, concise and relatively short and easy to read/understand. Coming up with a name might seem a daunting task at first but after you go through a few examples and practice a bit yourself, it will slowly start to become an easier process in time.
 
 The first step is to find a superfamily that you want to name. You might ask yourself 'Why can't I just choose a superfamily at random?' but as you will see, it might be quite tricky to find a suitable name for some of them, so the following steps will hopefully give you an idea on how to select a superfamily that might be easier to name. Please note that this workflow is what I generally do during the superfamily naming process, so you might find other resources that you would prefer to use, or you might want to take some of the steps in a different order, or might not check some of the resources I've described at all; don't worry, as long as you stick to the naming guidelines, everything will be alright!
 
@@ -35,11 +35,11 @@ The first step is to find a superfamily that you want to name. You might ask you
 * you may want to check medium-large superfamilies, so have a look at the FunFam Count (ideally don't go with the superfamilies that have none or 1-2 FunFams), and Sequence Count (at least 3-4 digit numbers, the larger, the better, since that means that the superfamiliy is probably more important)
 * if you're new to this process, it might be a good idea to select a superfamily that has an InterPro name associated with it
 * tip: I would suggest to always open the superfamily page in a new tab so you don't lose track of the superfamilies that you've already named; I usually keep a list of the superfamilies that I have named so I will know exactly which one comes next (if you want to see how my list looks, you can check the section)
-* great, now the real Sfam work begins!
+* great, now the real Sfam naming work begins!
 
 ### 2. Familiarise Yourself with the Superfamily
 
-> 4. check the 'Curation comments' and the 'Edit' sections
+> 1. check the 'Curation comments' and the 'Edit' sections
 * after you've chosen the superfamily that you want to name, have a look at the 'Curation comments' section (bottom of the page) and then at the 'Edit' box (top of the page, just above the superfamily ID)
 * in this way, you can see if the superfamily has been previously visited or/and annotated by another curator
 * if there are no comments or changes with the superfamilies, it's good to go!
@@ -48,14 +48,14 @@ The first step is to find a superfamily that you want to name. You might ask you
      * in other words, if the superfamily contains a lot of domains and they seem to be very diverse and have a variety of functions, localisations etc, you might want to leave it for later or discuss it with someone, since it might be quite tricky sometimes to try to include everything in the description box
      * if the superfamily has fewer domains, it might be easier since you will be able to check all the articles associated with the representative domains PDBs
 
-> 5. check the 'Keywords' tab
+> 2. check the 'Keywords' tab
 * these are the UniProt Keyword Pairs
 * what keyword pairs are most abundant?
 * from this tab, you can get an overall idea about what proteins are included in this superfamily
 * remember/write down some keywords so that you'll know what to look for when reading the literature
 * if the most abundant keywords are 'uncharacterised protein', please see the relevant section which describes in more detail the naming process of this type of superfamilies
 
-> 6. check the 'SwissProt' entries
+> 3. check the 'SwissProt' entries
 * what is UniProtKB/Swiss-Prot?
      * is a manually annotated protein sequence database, which brings together experimental results, computed features and scientific conclusions
      * here you can find annotated entries for many species, but the main focus is model organisms of distinct taxonomic groups to ensure the presence of representative members of all protein families
@@ -67,107 +67,145 @@ The first step is to find a superfamily that you want to name. You might ask you
 * it may also be difficult when there is a variety of different proteins and it's hard to come up with a common, comprehensive name that will represent the superfamily, since the literature doesn't seem to specify functions or localisations for all domains
      * in this case, checking individual UniProt pages of proteins might be helpful
 
-> 7. check the 'Species' tab
+> 4. check the 'Species' tab
 * this may be worth keeping in mind when you're writing the description; in case the domain is only relevant in e.g. viruses, bacteria, invertebrates or plants etc, then it is worth mentioning that the domain is significantly represented in e.g. arachnids, plants, bacteria, viruses etc or that the superfamily mostly comprises viral protein X
 * note that this only applies when there is a significant difference in the abundance across various species (e.g. it works if it's 500 in Bacteria and only 1,3, 10 in other species, but you should reconsider it if it's 200 in Bacteria, 200 in Invertebrates, 100 in Plants and Fungi etc)
 
-> 8. check 'GO terms' and 'Enzymes' tabs 
+> 5. check 'GO terms' and 'Enzymes' tabs 
 * these tabs are just for you to get an idea of what functions the proteins might have overall
 * you don't need to mention this in the description, unless you feel like it's of utmost importance
 * keep some functions in mind, they might be useful when you're reading the literature and later on when you start writing the description
 * GO = Gene Ontology - this term is used to describe the biology of a gene product in any organism [source: https://www.ebi.ac.uk/training/online/glossary; you can read more about GO at http://geneontology.org/]
      * you can search through the 3 tabs here - Molecular Function, Biological Processes and Cellular Component and find out more about the functions of the protein members of the superfamily
-* EC number = Enzyme Commission - this is a classification nomenclature for enzyme reactions [source: https://www.ebi.ac.uk/training/online/glossary; https://enzyme.expasy.org/ can also be a useful resource]
+* EC number = Enzyme Commission - this is a classification nomenclature for enzyme reactions [2]; (https://enzyme.expasy.org/ can be a useful resource)
      * here you can find the EC codes and the enzymatic activities associated with the superfamily you chose
      * just to point out, most of the times it's just a reaction written or the description of what the enzyme does (e.g. hydrolyses something, reduces something else etc); again, you don't have to write that, it's more just for your information
 
-> 9. also check the 'FunFams' tab when available
-* FunFams refer to functional families
+> 6. also check the 'FunFams' tab when available
+* FunFams refer to _Fun_ctional _Fam_ilies
+     * since the superfamilies in CATH can often be functionally and structurally diverse, they have been sub-classified into FunFams using a subclassification protocol purely based on sequence patterns
+     * relatives within these FunFams are likely to share highly similar structures and functions [1]
 * the information here might be useful when naming the superfamily, as it will help you to create a unique and specific name
 
-### 3. Coming Up with a Suggestive, Significant and Unique Name
+> 7. find out more about the most representative domains of the superfamily
+* all superfamily pages have a 3D view where you can see the most representative protein domain (or domains)
+* on the bottom left corner you can find the PDB ID and the chain (these will be useful for later)
+* if you hover over the coloured line (which represents the domain) you can see the CATH superfamily code, the PDB and PDBe start and stop residues
+* if the domain is part of an MCD (multi-chain domain), there will be several other coloured (more fade) lines; if you hover over those, you will see the superfamilies that those domains are associated with
+     * tip: whenever you come across a superfamily with multiple domains, it's useful to check the other superfamilies and see if they have been annotated;
+          * if so, you may find it easier to annotate your specific entry;
+          * if not, you can access and edit the superfamily yourself, since you are now (or rather, you will be, after reading the associated literature and everything else) familiar with what the other domains do as well; you can use the same introductory paragraph about the protein function and background information about the superfamily; 
 
-> 10. check Pfam and InterPro for suggested names and descriptions
+### 3. Coming Up with a Suggestive, Significant, Concise and Unique Name
+
+> 1. check Pfam and InterPro
 * these are the most essential tools for coming up with a good name for the superfamily;
-* they will also help with writing the descriptions, but this will be discussed in the next section
+* usually Pfam and InterPro families have their own names, but they don't always match with how we would like to name our superfamilies; (for example, they sometimes include the word 'superfamily', or other 'forbidden' words such as 'like' or 'putative'; see the relevant section for Sfam naming guidelines)
+* you can keep the Pfam/InterPro name but please adjust it to the guidelines for Sfam naming
+* Pfam and InterPro will also be extremely helpful when writing descriptions, but this will be discussed in the next section, which is entirely dedicated to writing descriptions
 
-> 11. check PDBs and access the papers that describe a certain protein/domain/motif etc
+> 2. check the 'PDBs' tab and access the literature associated with the PDBs
+* the most helpful research articles to look at are the ones associated with the most representative domain (if you look at the 3D view within the superfamily page, you can see the PDB code and the chain for each representative domain, and you can browse through all representative domains)
 * find the figures and confirm the where the representative domain is, what it does, what name it has (if suggested by the authors of the paper)
 * read the research papers available about one protein (or more) and find what it does, where the domain of interest is located, what function it has;
-* also check PDB IDs links
-* if there are less than 10-15 PDBs for a superfamily it is worth checking all the papers to confirm that the suggested superfamily name is good
+* also check PDB IDs links - these will take you to the PDBe website
+     * here it might be useful to check the molecule details (under the 'Structure analysis' tab - but be aware that sometimes there is more than one chain and it might not correspond to the CATH superfamily you are analysing)
+     * you can see the PDB sequence viewer under the Macromolecules section, how the CATH superfamily overlaps with other databases, such as UniProt, SCOP etc
+     * you can also see the topology map, and a 3D view of the domain (which is dark red, while the rest of the protein appears light pink)
+* if there are less than 5-10 PDBs for a superfamily it is worth checking all the papers associated with them, to confirm that the suggested superfamily name is good enough
 
-> 12.	in difficult situations:
-* search PDBe, InterPro, Pfam, or just google the structure or name or code
-* ask for help, write down the issues etc
+> 3. for tricky/difficult cases:
+* use the following resources: PDBe, PDBsum, access a few UniProt/SwissProt entries, view the domain in PyMol/RasMol or other 3D viewers, check the catalytic active sites atlas (https://www.ebi.ac.uk/thornton-srv/m-csa/browse/)
+* look through the references in the associated literature articles to access other articles that might be relevant
+* just google the structure or name or code
+* search PubMed - you might find other relevant articles
+* ask for help, write down the issues so they can be discussed later
+* if you find anything that looks suspicious, such as inconsistent domain chopping etc please raise the issue in the 'Issues' tab of this repository
 
 ## How to Write a Good and Comprehensive Description
 
-* don't waffle - keep it as short as possible, but write as much significant information as you can
-* generally, the description should include what protein(s)/domain(s)/region(s)/motif(s) etc the superfamily describes, their function(s), key roles and structural characteristics or, where it is the case, briefly include some distinctive features of the superfamily that make it different from other superfamilies. The descriptions vary according to the amount of information available from the scientific literature and other annotation sources, such as InterPro or Pfam.
-* the description should include:
-     * a short introduction about the superfamily - mentioning what the superfamily includes, mention the organisms where the domain was characterised or where it is often found, describe what the entry represents. Often background information about the superfamily function or importance was added.
-     * description of what the superfamily entry represents, what conformation, topology or fold it has and where it is located - for instance: C-terminal/N-terminal, functional domain, helical bundle or beta-sheet domain, subunit of a protein, monomer/homodimer, full-length protein etc.
-     * description of the domain function (if known)
-     * all descriptions have references, usually at the end of the description - PMID or doi where cited directly or modified from research papers, Pfam ID and InterPro ID when descriptions are based on their annotations.
+> 1. check Pfam and InterPro for suggested names and descriptions
+> 2. search the PDBs tab
+> 3. access the available literature associated with the superfamily
 
+* general tips
+     * don't waffle - keep it as short as possible, but write as much significant information as you can
+     * keep it simple - we are only interested in one significant domain within the superfamily
+     * usually the abstract, introduction and discussion sections in the papers have the most relevant information you need to write the description (in other words, don't bother reading the methods; sometimes, however, there might be very useful ideas in the results section, as well as relevant figures)
+     * generally, the description should include what protein(s)/domain(s)/region(s)/motif(s) etc the superfamily consists of, their function(s), key roles and structural characteristics; also, briefly include some distinctive features of the superfamily that make it stand out
+     * the descriptions vary according to the amount of information available across the literature and other annotation sources, such as InterPro or Pfam
+     * be as objective as possible, don't include your own comments or opinions (how wonderful this protein is etc)
 
-* don't forget to include the citation !!!
+* what the the description **should** include:
+     * a short introduction/background information about the superfamily - mentioning what type(s) of domains/proteins/motifs etc the superfamily includes, the organisms where the domain was characterised or where it is often found, describe what the entry represents; often background information about the superfamily function or importance was briefly mentioned.
+     * description of what the superfamily entry represents, what conformation, topology or fold it has and where it is located - for instance: C-terminal/N-terminal, functional domain, helical bundle or beta-sheet domain, an entire subunit of a protein, monomer/homodimer, full-length/truncated protein etc
+     * short description of the domain function (if known)
+     * all descriptions have references
+          * this includes: DOI, PMID (where cited directly or modified from research papers) Pfam ID and InterPro ID (when descriptions are based on their annotations)
+          * you can use in-text, as well as end-of-text references
+          * usually, you can insert references within the text when you copy directly from the literature
+          * even if you have in-text references, it's always a good idea to re-write them at the end of each description (leave some spaces after the description), so that when the superfamilies will be updated they will be accessible and visible as hyperlinks that take you to the particular resource
+     * pay attention, sometimes when you copy from a website, the dashes and some other characters (for example greek letters like alpha, beta, psi, phi etc) are not recognised by the text editor so they will appear weird after you submit the description
 
+* what the description **shouldn't** include
+     * too much background information about the protein, its function, importance or biomedical applications
+     * unnecessary or irrelevant information about other domains within a protein complex
+     * you don't need to mention residues, or specific residues unless you are 100% sure it's very specific to the superfamily and it applies across all domains within the superfamily, not only the representative domain
 
 ## Uncharacterised protein superfamilies
-* score with little confidence since there is little information available so any annotations or descriptions are poor.
-* mention DUF domain ID from Pfam
-* include Pfam and InterPro ID
+* these superfamilies aren't a top priority at the moment, but in case you come across a big superfamily full of uncharacterised domains, here's some general tips so you know what to do:
+* score with little confidence since there is little information available so any annotations or descriptions are poor
+* mention DUF domain ID from Pfam (e.g. DUF123)
+* include Pfam and InterPro ID (PF12345)
+* an example: Uncharacterised protein PF12345, DUF123, domain 1 (or N-terminal domain)
 
 - - - -
+# Superfamily Naming Guidelines
+(Based on the InterPro Guidelines)
 
-# InterPro Guidelines
-
-* Must be no more than 100 characters
-* Must be unique
-* Must start with upper case (unless initial term represents an accepted and common abbreviation, e.g. tRNA, rRNA, cAMP)
-* Only capitalise proper nouns within the name (e.g. Gram)
-* Gene product abbreviations, the first and last letter should be capitalised: AbcA; this is irrespective of the genome nomenclature standards for individual organisms.
-* Can contain the following grammatical symbols:
-     * Slash - / represents 'or' or 'and', e.g. subunits B/E, alpha/beta, 1/2
-     * Prime - ' and brackets: (),[] can be used in enzyme or chemical terms
-     * Hyphen, can be used as a modifier, e.g. Abc1-like, archaeal-like
-* Must not contain the following grammatical symbols:
+* must be no more than **100 characters**
+* must be **unique**
+* must start with **upper case** (unless initial term represents an accepted and common abbreviation, e.g. tRNA, rRNA, cAMP)
+* **capitalisation**: 
+     * only capitalise proper nouns within the name (e.g. Gram)
+     * gene product abbreviations, the first and last letter should be capitalised: AbcA; this is irrespective of the genome nomenclature standards for individual organisms.
+* can contain the following grammatical symbols:
+     * Slash (/) represents 'or' or 'and', e.g. subunits B/E, alpha/beta, 1/2
+     * Prime (') and brackets ((),[]) can be used in enzyme or chemical terms
+     * Hyphen, (-) can be used as a modifier, e.g. Abc1-like, archaeal-like
+* must *NOT* contain the following grammatical symbols:
      * underscore
      * dash
      * mathematical symbols +, -, *, \
      * colon
      * semi-colon
-Must not contains the following words:
+* must *NOT* contains the following words:
      * plurals e.g. proteins, subunits
-     * with
-     * within
-     * on
-     * an
-     * to
-     * in
+     * prepositions (with, within, on, to, in etc)
+     * a/an/one
      * involved
-     * protein - unless it is specifically part of the Name e.g. Uncharacterised conserved protein (UCP), Vacuolar protein sorting (Vps)
-     * CONJUNCTIONS: for, and, nor, but, or, so
-* Avoid referring to the following, unless this is accurate representation of the protein family name:
+     * protein (unless it is specifically part of the name e.g. Uncharacterised conserved protein UCP, Vacuolar protein sorting Vps)
+     * conjunctions (for, and, nor, but, or, so etc)
+* **avoid** referring to the following, unless this is accurate representation of the protein family name:
      * organs
      * tissue types
      * cell types
-* Generally avoid the use of the following terms:
+* generally **avoid** the use of the following terms:
      * precursor
-     * homologue
+     * homologue/homolog
      * paralog
      * ortholog
      * gene
-* Positional restraints; names should not begin with:
+     * chain
+* positional restraints; names should not begin with:
      * Predicted
      * Probable
      * Putative
-* Modifiers
+* modifiers
      * type
      * related,
      * associated
+     * like
 * These should ONLY be used with a hyphen, attached to the term they are intended to modify, e.g. bacterial-type, Abc1-related, Vps21-associated.
 * Avoid acronyms and abbreviations in names wherever possible
      * Exceptions are the use of abbreviations used for protein COMPLEXs, for example: DASH complex, subunit Spc19, MRN complex, subunit Mre11
@@ -195,6 +233,11 @@ Must not contains the following words:
      * Uncharacterised protein family , = InterPro
      * Uncharacterised_<text/modifier>
      * For use where a member database family does not use its own format for an entry where the contents have no known function.
+
+
+
+
+
 
 
 
