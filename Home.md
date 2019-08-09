@@ -237,7 +237,7 @@ The first step is to find a superfamily that you want to name. You might ask you
 Note: many superfamilies have been automatically renamed by Ilya (see his repo here https://github.com/CATH-summer-2018/SFAM-renaming); it would be worth having a look at some of the superfamilies he pulled out and flag out the issues in case they are present in superfamilies currently found in CATH; I am unsure whether the changes have been made or not though (yet)
 
 - - - - 
-
+## Conclusions
 
 As promised, here is an example of how the table/list of the superfamilies that I have curated looks, so that I can keep track of my work. I use and Excel spreadsheet, but you can use anything that works for you (for example you can create a Word document, or use the 'Notes' app, or even pen and paper, but with the last one it's quite difficult to ctrl+F a handwritten table...)
 
