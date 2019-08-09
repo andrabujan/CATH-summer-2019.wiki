@@ -256,7 +256,7 @@ References/resources that I've found really useful:
 * [1] obviously, http://www.cathdb.info/wiki and http://www.cathdb.info/wiki/doku/?id=faq
 * [2] https://www.ebi.ac.uk/training/online/glossary/ - this is such a fantastic website, there are many resources you can find here, my favourites are the online trainings/short courses; the online glossary was a blessing, especially when I felt so lost with all the 'terrifying' terminology (also: there is a really nice online training on their website called 'Bioinformatics for the Terrified' - it's a great first step to get yourself acquainted with  the world of bioinformatics)
 * https://www.ebi.ac.uk/thornton-srv/m-csa/browse/
-* gene3d.biochem.ucl.ac.uk
+* http://gene3d.biochem.ucl.ac.uk
 * https://www.ebi.ac.uk/pdbe/
 * https://www.ebi.ac.uk/interpro/beta/
 * https://www.uniprot.org/
