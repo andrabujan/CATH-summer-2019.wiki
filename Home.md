@@ -8,7 +8,7 @@ This page is dedicated to the best approach to naming various superfamilies. Her
 
 ### 1. Getting Started - Choose a Superfamily 
 
-If you're new to CATH, welcome! If not, welcome back! If you need a refresher on what a superfamily is or how the CATH hierarchy works, feel free to browse through these nice resources on the CATH website (http://www.cathdb.info/wiki/doku/?id=tutorials:index). At the end of this article, you can find some of the websites and other resources I have found extremely useful and referenced throughout this help-file. 
+If you're new to CATH, welcome! If not, welcome back! If you need a refresher on what a superfamily is or how the CATH hierarchy works, feel free to browse through these nice resources on the CATH website (http://www.cathdb.info/wiki/doku/?id=tutorials:index, http://www.cathdb.info/wiki and http://www.cathdb.info/wiki/doku/?id=faq). At the end of this article, you can find some of the websites and other resources I have found extremely useful and referenced throughout this help-file. 
 
 So, what is a superfamily? Long story short, a homologous superfamily in CATH groups together protein domains which are thought to share a common ancestor and can therefore be described as homologous [1]. This 'definition' will be useful to keep in mind in particular when you are choosing a name for the superfamily, as it needs to be as general as possible in order to include most of (preferably all) the protein domains within the superfamily, but at the same time, it also needs to be unique, concise and relatively short and easy to read/understand. Coming up with a name might seem a daunting task at first but after you go through a few examples and practice a bit yourself, it will slowly start to become an easier process in time.
 
@@ -253,12 +253,12 @@ As promised, here is an example of how the table/list of the superfamilies that 
 - - - - 
 
 References/resources that I've found really useful:
-* [1] obviously, http://www.cathdb.info/wiki and http://www.cathdb.info/wiki/doku/?id=faq
-* [2] https://www.ebi.ac.uk/training/online/glossary/ - this is such a fantastic website, there are many resources you can find here, my favourites are the online trainings/short courses; the online glossary was a blessing, especially when I felt so lost with all the 'terrifying' terminology (also: there is a really nice online training on their website called 'Bioinformatics for the Terrified' - it's a great first step to get yourself acquainted with  the world of bioinformatics)
-* https://www.ebi.ac.uk/thornton-srv/m-csa/browse/
-* http://gene3d.biochem.ucl.ac.uk
-* https://www.ebi.ac.uk/pdbe/
-* https://www.ebi.ac.uk/interpro/beta/
-* https://www.uniprot.org/
-* http://www.ebi.ac.uk/thornton-srv/databases/cgi-bin/pdbsum/GetPage.pl?pdbcode=index.html
-* http://scop.mrc-lmb.cam.ac.uk/scop/ (pay attention that SCOP have a different sort of classification than CATH)
+* [1] obviously, http://www.cathdb.info;
+* [2] https://www.ebi.ac.uk/training/online/glossary/ - this is such a fantastic website, there are many resources you can find here, my favourites are the online trainings/short courses; the online glossary was a blessing, especially when I felt so lost with all the 'terrifying' terminology (also: there is a really nice online training on their website called 'Bioinformatics for the Terrified' - it's a great first step to get yourself acquainted with  the world of bioinformatics);
+* https://www.ebi.ac.uk/thornton-srv/m-csa/browse/;
+* http://gene3d.biochem.ucl.ac.uk/;
+* https://www.ebi.ac.uk/pdbe/;
+* https://www.ebi.ac.uk/interpro/beta/;
+* https://www.uniprot.org/;
+* http://www.ebi.ac.uk/thornton-srv/databases/cgi-bin/pdbsum/GetPage.pl?pdbcode=index.html;
+* http://scop.mrc-lmb.cam.ac.uk/scop/; (please note though that SCOP have a different sort of classification than CATH)
