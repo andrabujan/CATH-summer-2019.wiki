@@ -1,7 +1,7 @@
 # Welcome to the CATH-summer-2019 wiki!
 
 
-This page is dedicated to the best approach to naming various superfamilies. Here, you will find a step-by-step guide on how to name CATH homologous superfamilies and how to write comprehensive descriptions, including some general naming guidelines, as well as issues to pay attention to when naming or re-naming a superfamily. Happy SFam naming!
+This page is dedicated to the best approach to naming various superfamilies. Here, you will find a step-by-step guide on how to name CATH homologous superfamilies and how to write comprehensive descriptions, including some general naming guidelines, as well as issues to pay attention to when naming or re-naming a superfamily. Happy Sfam naming!
 
 
 ## How to Name Superfamilies and How to Write a Good Description - A Step By Step Guide
@@ -80,7 +80,7 @@ The first step is to find a superfamily that you want to name. You might ask you
      * just to point out, most of the times it's just a reaction written or the description of what the enzyme does (e.g. hydrolyses something, reduces something else etc); again, you don't have to write that, it's more just for your information
 
 > 6. also check the 'FunFams' tab when available
-* FunFams refer to _Fun_ctional _Fam_ilies
+* FunFams refer to Functional Families
      * since the superfamilies in CATH can often be functionally and structurally diverse, they have been sub-classified into FunFams using a subclassification protocol purely based on sequence patterns
      * relatives within these FunFams are likely to share highly similar structures and functions [1]
 * the information here might be useful when naming the superfamily, as it will help you to create a unique and specific name
@@ -128,8 +128,8 @@ The first step is to find a superfamily that you want to name. You might ask you
 
 * general tips
      * don't waffle - keep it as short as possible, but write as much significant information as you can
-     * keep it simple - we are only interested in one significant domain within the superfamily
-     * usually the abstract, introduction and discussion sections in the papers have the most relevant information you need to write the description (in other words, don't bother reading the methods; sometimes, however, there might be very useful ideas in the results section, as well as relevant figures)
+     * keep it simple - we are interested in a significant domain within the superfamily
+     * usually the abstract, introduction and discussion sections, as well as some figures in the papers have the most relevant information you need to write the description (in other words, don't waste time reading the methods; sometimes, however, there might be very useful ideas in the results section)
      * generally, the description should include what protein(s)/domain(s)/region(s)/motif(s) etc the superfamily consists of, their function(s), key roles and structural characteristics; also, briefly include some distinctive features of the superfamily that make it stand out
      * the descriptions vary according to the amount of information available across the literature and other annotation sources, such as InterPro or Pfam
      * be as objective as possible, don't include your own comments or opinions (how wonderful this protein is etc)
@@ -139,14 +139,15 @@ The first step is to find a superfamily that you want to name. You might ask you
      * description of what the superfamily entry represents, what conformation, topology or fold it has and where it is located - for instance: C-terminal/N-terminal, functional domain, helical bundle or beta-sheet domain, an entire subunit of a protein, monomer/homodimer, full-length/truncated protein etc
      * short description of the domain function (if known)
      * all descriptions have references
-          * this includes: DOI, PMID (where cited directly or modified from research papers) Pfam ID and InterPro ID (when descriptions are based on their annotations)
-          * you can use in-text, as well as end-of-text references
+          * this includes: DOI OR PMID (where cited directly or modified from research papers), Pfam ID and InterPro ID (when descriptions are based on their annotations)
+          * use in-text, as well as end-of-text references
           * usually, you can insert references within the text when you copy directly from the literature
-          * even if you have in-text references, it's always a good idea to re-write them at the end of each description (leave some spaces after the description), so that when the superfamilies will be updated they will be accessible and visible as hyperlinks that take you to the particular resource
-     * pay attention, sometimes when you copy from a website, the dashes and some other characters (for example greek letters like alpha, beta, psi, phi etc) are not recognised by the text editor so they will appear weird after you submit the description
+          * even if you have in-text references, it's always a good idea to re-write them at the end of each description (leave some spaces after the description), so that when the superfamilies will be updated they will be accessible and visible as links that take you to the particular resource
+     * it's always good practice to check the description after it has been submitted, because sometimes when you copy from a pdf or specific websites, the dashes, numbers (1 turns into l) and some other characters (for example greek letters like alpha, beta, psi, phi etc) are not recognised by the text editor so they will appear weird after you submit the description
 
 * what the description **shouldn't** include
      * too much background information about the protein, its function, importance or biomedical applications
+     * too much introductory information (e.g. explaining what a ribosome is and what it does) 
      * unnecessary or irrelevant information about other domains within a protein complex
      * you don't need to mention residues, or specific residues unless you are 100% sure it's very specific to the superfamily and it applies across all domains within the superfamily, not only the representative domain
 
@@ -171,7 +172,7 @@ The first step is to find a superfamily that you want to name. You might ask you
      * Slash (/) represents 'or' or 'and', e.g. subunits B/E, alpha/beta, 1/2
      * Prime (') and brackets ((),[]) can be used in enzyme or chemical terms
      * Hyphen (-) can be used as a modifier, e.g. Abc1-like, archaeal-like
-* must **NOT** contain the following grammatical symbols:
+* must **NOT** contain the following grammatical symbols:background
      * underscore
      * dash
      * mathematical symbols +, -, *, \
