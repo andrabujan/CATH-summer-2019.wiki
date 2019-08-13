@@ -112,7 +112,11 @@ The first step is to find a superfamily that you want to name. You might ask you
      * you can also see the topology map, and a 3D view of the domain (which is dark red, while the rest of the protein appears light pink)
 * if there are less than 5-10 PDBs for a superfamily it is worth checking all the papers associated with them, to confirm that the suggested superfamily name is good enough
 
-> 3. for tricky/difficult cases:
+> 3. what **not** to include in a superfamily name
+* N-/C-terminal domains UNLESS literature for representative domain PDBs confirms and the same domain name appears in all papers/PDBs/everything associated with the superfamily; Gene3D is also useful to see the multi-domain architecture to increase the confidence that the only way to name the superfamily is to include 'N/C-terminal'
+* numbers - domain 1/2 etc UNLESS [see reason above]
+
+> 4. for tricky/difficult cases:
 * use the following resources: PDBe, PDBsum, access a few UniProt/SwissProt entries, view the domain in PyMol/RasMol or other 3D viewers, check the catalytic active sites atlas (https://www.ebi.ac.uk/thornton-srv/m-csa/browse/)
 * look through the references in the associated literature articles to access other articles that might be relevant
 * just google the structure or name or code
