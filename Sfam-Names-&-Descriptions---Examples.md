@@ -4,7 +4,7 @@ This page is a place where you can find superfamily names and descriptions that 
 
 > when there is a limited amount of information available
 
-Example 1 - ribosomal proteins
+**Example 1 - ribosomal proteins**
 * usually these superfamileis are quire straightforward to name
 * examples:
      * Ribosomal protein L31e [3.10.440.10] (n.b. this is a WCD so there is no reason to mention 'domain' in the name of the superfamily);
@@ -15,5 +15,7 @@ Example 1 - ribosomal proteins
      * a short introduction about the subunit/ribosomal protein (only if available on InterPro or other resources)
      * 'This superfamily entry consists of the (...) domain from the ribosomal protein (...)' or 'The superfamily represents the (...) domain found in ribosomal proteins (...)'
      * don't forget to reference literature and add Pfam and InterPro IDs mapped to the superfamily entry
-     
+
+**Example 2 - uncharacterised protein domains (DUFs)**
+
 > when there are quite a lot of resources
