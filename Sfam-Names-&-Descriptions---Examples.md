@@ -2,7 +2,7 @@
 
 This page is a place where you can find superfamily names and descriptions that might be helpful in order to keep the everything consistent throughout CATH.
 
-> when there is a limited amount of information available
+> when there is a limited amount of information available in the literature and other resources
 
 **Example 1 - ribosomal proteins**
 * usually these superfamilies are relatively straightforward to name
@@ -20,4 +20,4 @@ This page is a place where you can find superfamily names and descriptions that 
 
 **Example 2 - uncharacterised protein domains (DUFs)**
 
-> when there are quite a lot of resources
+> when there are quite a lot of resources (detailed descriptions in InterPro or Pfam and literature)
