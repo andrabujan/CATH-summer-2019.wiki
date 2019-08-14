@@ -6,7 +6,10 @@ This page is a place where you can find superfamily names and descriptions that 
 
 **Example 1 - ribosomal proteins**
 * usually these superfamilies are relatively straightforward to name
-* L or S suggests whether it is found in the large or small subunit of the ribosome, therefore it is not necessary to include whether it is present in the 30S, 50S, 40S or 60S
+* L or S suggests whether it is found in the large or small subunit of the ribosome, therefore it is not necessary to include whether it is present in the 30S, 50S, 40S or 60S in the superfamily name; it may be worth including it in the description;
+* some ribosomal proteins end in 'e', 'ae' (e.g. S21e), which refers to the type or taxonomy (eukaryotic, archaeal etc). to keep the superfamily name
+     * this may be excluded from the superfamily name so that the name will be general
+     * it may be included in the description if it is taken out from the name (refer to the representative domain)
 * name examples:
      * Ribosomal protein L31e [3.10.440.10] (n.b. this is a WCD so there is no reason to mention 'domain' in the name of the superfamily);
      * Ribosomal protein S4e, central domain [2.40.50.740];
@@ -14,7 +17,7 @@ This page is a place where you can find superfamily names and descriptions that 
      * Ribosomal protein L11, RNA binding domain [1.10.10.2720];
 * the description could contain the following ideas:
      * a short introduction about the subunit/ribosomal protein (only if available on InterPro or other resources)
-          * see superfamily
+          * see superfamily ....
      * 'This superfamily entry consists of the (...) domain from the ribosomal protein (...)' or 'The superfamily represents the (...) domain found in ribosomal proteins (...)'
      * don't forget to reference literature and add Pfam and InterPro IDs mapped to the superfamily entry
 
