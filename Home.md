@@ -137,12 +137,14 @@ The first step is to find a superfamily that you want to name. You might ask you
      * generally, the description should include what protein(s)/domain(s)/region(s)/motif(s) etc the superfamily consists of, their function(s), key roles and structural characteristics; also, briefly include some distinctive features of the superfamily that make it stand out
      * the descriptions vary according to the amount of information available across the literature and other annotation sources, such as InterPro or Pfam
      * be as objective as possible, don't include your own comments or opinions (how wonderful this protein is etc)
+     * it might a good idea sometimes to check the references that InterPro description are based on, since they are very useful, and it may (rarely) be the case that the papers they cite cannot be found in the PDB tab of the CATH superfamily
+     * if you there is no InterPro mapping directly available from the superfamily page, you can go to the InterPro family via the 'InterPro' tab from the Pfam page (in all cases, Pfam is mapped to CATH, even if there is a small % overlap); from there, you can access the homologous superfamily in InterPro, which usually have the most helpful descriptions
 
 * what the the description **should** include:
      * a short introduction/background information about the superfamily - mentioning what type(s) of domains/proteins/motifs etc the superfamily includes, the organisms where the domain was characterised or where it is often found, describe what the entry represents; often background information about the superfamily function or importance was briefly mentioned.
      * description of what the superfamily entry represents, what conformation, topology or fold it has and where it is located - for instance: C-terminal/N-terminal, functional domain, helical bundle or beta-sheet domain, an entire subunit of a protein, monomer/homodimer, full-length/truncated protein etc
      * short description of the domain function (if known)
-     * all descriptions have references
+     * all descriptions have referencesto keep the superfamily name
           * this includes: DOI OR PMID (where cited directly or modified from research papers), Pfam ID and InterPro ID (when descriptions are based on their annotations)
           * use in-text, as well as end-of-text references
           * usually, you can insert references within the text when you copy directly from the literature
