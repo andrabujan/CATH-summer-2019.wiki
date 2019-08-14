@@ -20,7 +20,8 @@ This page is a place where you can find superfamily names and descriptions that 
      * what it interacts with, any functional characteristics etc
      * don't forget to reference literature and add Pfam and InterPro IDs mapped to the superfamily entry
 * description examples:
-> when there is not much info available
+     > when there is not much info available
+
      * 'This superfamily includes the ribosomal protein L39 found in the eukaryotic and archaeal large subunit of the ribosome' [1.10.1620.10, Ribosomal protein L39]
      * 
      * template 1: 'This superfamily entry consists of the (...) domain from the ribosomal protein (...)'
