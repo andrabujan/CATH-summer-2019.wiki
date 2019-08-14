@@ -6,6 +6,7 @@ This page is a place where you can find superfamily names and descriptions that 
 
 **Example 1 - ribosomal proteins**
 * usually these superfamilies are relatively straightforward to name
+* L or S suggests whether it is found in the large or small subunit of the ribosome, therefore it is not necessary to include whether it is present in the 30S, 50S, 40S or 60S
 * name examples:
      * Ribosomal protein L31e [3.10.440.10] (n.b. this is a WCD so there is no reason to mention 'domain' in the name of the superfamily);
      * Ribosomal protein S4e, central domain [2.40.50.740];
