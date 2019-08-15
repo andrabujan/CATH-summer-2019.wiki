@@ -9,7 +9,8 @@ This page is a place where you can find superfamily names and descriptions that 
      * this may be excluded from the superfamily name so that the name will be general to keep the superfamily names consisent throughout CATH
      * it may be included in the description if it is taken out from the name (refer to the representative domain)
 * name examples:
-     * Ribosomal protein L31e [3.10.440.10] (n.b. this is a WCD so there is no reason to mention 'domain' in the name of the superfamily);
+     * Ribosomal protein L31 [3.10.440.10] (this is a WCD so there is no reason to mention 'domain' in the name of the superfamily);
+     * Ribosomal protein S21 [3.30.1230.20]
      * Ribosomal protein L25, C-terminal domain [2.170.120.20];
      * Ribosomal protein S4, central domain [2.40.50.740];
      * Ribosomal protein L11, C-terminal domain [1.10.10.250];
